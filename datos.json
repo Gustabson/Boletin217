@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-28T23:45:18.780Z",
+  "actualizado": "2026-11-29T16:59:08.700Z",
   "criterio": "CABEZA > primeros 5 números",
   "atrasados": {
     "jujuy": {
@@ -18,10 +18,10 @@
       "fuente": "https://www.tujugada.com.ar/quiniela-salta-estadisticas.asp",
       "numeros": [
         "01",
-        "29",
         "59",
         "55",
-        "33"
+        "33",
+        "73"
       ]
     },
     "cordoba": {
@@ -30,9 +30,9 @@
       "numeros": [
         "21",
         "59",
-        "55",
-        "51",
-        "62"
+        "62",
+        "70",
+        "31"
       ]
     },
     "ciudad": {
@@ -43,7 +43,7 @@
         "35",
         "44",
         "87",
-        "83"
+        "86"
       ]
     },
     "provincia": {
@@ -67,7 +67,7 @@
         "89",
         "94",
         "74",
-        "44"
+        "32"
       ]
     },
     "salta": {
@@ -108,10 +108,10 @@
       "fuente": "https://www.tujugada.com.ar/quiniela-provincia-buenos-aires-estadisticas.asp",
       "numeros": [
         "20",
-        "06",
         "68",
-        "54",
-        "95"
+        "06",
+        "95",
+        "54"
       ]
     }
   }
