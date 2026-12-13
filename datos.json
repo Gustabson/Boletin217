@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-12T14:54:55.593Z",
+  "actualizado": "2026-12-13T06:29:18.563Z",
   "criterio": "CABEZA > primeros 5 números",
   "atrasados": {
     "jujuy": {
@@ -39,11 +39,11 @@
       "nombre": "CIUDAD",
       "fuente": "https://www.tujugada.com.ar/quiniela-nacional-estadisticas.asp",
       "numeros": [
-        "29",
         "35",
         "44",
         "87",
-        "86"
+        "86",
+        "26"
       ]
     },
     "provincia": {
@@ -110,8 +110,8 @@
         "20",
         "06",
         "68",
-        "95",
-        "54"
+        "54",
+        "95"
       ]
     }
   }
