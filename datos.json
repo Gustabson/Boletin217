@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-16T18:59:12.767Z",
+  "actualizado": "2026-12-17T08:35:18.173Z",
   "criterio": "CABEZA > primeros 5 números",
   "atrasados": {
     "jujuy": {
@@ -8,9 +8,9 @@
       "numeros": [
         "01",
         "87",
-        "43",
         "61",
-        "37"
+        "37",
+        "24"
       ]
     },
     "salta": {
@@ -50,11 +50,11 @@
       "nombre": "PROVINCIA",
       "fuente": "https://www.tujugada.com.ar/quiniela-provincia-buenos-aires-estadisticas.asp",
       "numeros": [
-        "91",
         "22",
         "75",
         "68",
-        "03"
+        "03",
+        "40"
       ]
     }
   },
