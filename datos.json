@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-28T19:13:24.515Z",
+  "actualizado": "2026-12-29T21:19:14.183Z",
   "criterio": "CABEZA > primeros 5 números",
   "atrasados": {
     "jujuy": {
@@ -19,9 +19,9 @@
       "numeros": [
         "33",
         "49",
-        "05",
         "48",
-        "94"
+        "94",
+        "91"
       ]
     },
     "cordoba": {
@@ -29,10 +29,10 @@
       "fuente": "https://www.tujugada.com.ar/quiniela-cordoba-estadisticas.asp",
       "numeros": [
         "21",
-        "70",
         "76",
-        "56",
-        "25"
+        "25",
+        "63",
+        "22"
       ]
     },
     "ciudad": {
