@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-31T17:57:22.286Z",
+  "actualizado": "2026-12-31T23:43:13.739Z",
   "criterio": "CABEZA > primeros 5 números",
   "atrasados": {
     "jujuy": {
@@ -17,11 +17,11 @@
       "nombre": "SALTA",
       "fuente": "https://www.tujugada.com.ar/quiniela-salta-estadisticas.asp",
       "numeros": [
-        "33",
         "49",
         "48",
         "91",
-        "68"
+        "68",
+        "14"
       ]
     },
     "cordoba": {
