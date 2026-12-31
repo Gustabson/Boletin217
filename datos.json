@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-31T09:35:08.786Z",
+  "actualizado": "2026-12-31T17:57:22.286Z",
   "criterio": "CABEZA > primeros 5 números",
   "atrasados": {
     "jujuy": {
@@ -52,9 +52,9 @@
       "numeros": [
         "22",
         "75",
-        "68",
         "16",
-        "29"
+        "29",
+        "99"
       ]
     }
   },
